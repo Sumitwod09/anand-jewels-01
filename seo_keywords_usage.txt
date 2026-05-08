@@ -1,0 +1,68 @@
+Aananda Jewellers — SEO Keywords & Implementation Summary
+==========================================================
+
+This document outlines the primary keywords integrated into the Aananda Jewellers PWA to optimize for search engines and brand positioning, specifically shifting the focus from diamonds to custom gold.
+
+1. Custom Gold Jewellery
+-----------------------
+- Usage: Primary SEO Keyword. 
+- Locations: 
+  * Metadata Title: "Custom Gold Jewellery & Bridal Sets | Aananda Jewellers"
+  * Hero Section Title: "Exquisite Custom Gold Art"
+  * Hero Action Button: "Shop Custom Gold"
+  * Category Labels: "Gold Rings", "Necklaces", "Earrings", "Bangles".
+
+2. Bespoke Bridal Sets
+---------------------
+- Usage: Targeting the wedding and engagement market.
+- Locations:
+  * Page Metadata Description.
+  * Section Heading: "Bespoke Gold Bridal Sets" (replacing Diamond Engagement Rings).
+  * Feature Description: "crafting bespoke gold sets... using recycled gold."
+
+3. Mumbai Artisan / Mumbai Craftsmanship
+---------------------------------------
+- Usage: Local SEO to capture Mumbai-based intent and highlight heritage.
+- Locations:
+  * Hero Eyebrow: "Custom Gold Artisan"
+  * Aananda Promise Card: "Mumbai Artisan"
+  * Description: "Supporting local craftsmanship and heritage designs in the heart of Mumbai."
+
+4. Minimalist Daily Wear
+-----------------------
+- Usage: Targeting the modern, minimalist essentials market.
+- Locations:
+  * Hero Subtitle: "...trusted destination for custom handmade gold jewellery and minimalist daily wear essentials."
+  * Hero Action Button: "Minimalist Wear"
+  * Aananda Promise Card: "Minimalist Daily"
+
+5. BIS Hallmarked Gold
+---------------------
+- Usage: Trust-building and compliance keyword for the Indian jewellery market.
+- Locations:
+  * Announcement Bar: "✦ ... BIS Hallmarked | Premium Quality ✦"
+  * Trust Bar: "BIS Hallmarked Gold"
+  * Aananda Promise Card: "BIS Hallmarked — your absolute guarantee of purity."
+
+6. 22K & 24K Gold Rates
+----------------------
+- Usage: Real-time utility keywords to drive recurring traffic.
+- Locations:
+  * Live Gold Rate Banner: "22K/g" and "24K/g"
+  * POS Interface: "Live Gold Rate"
+
+7. Sustainable & Recycled Gold
+-----------------------------
+- Usage: Eco-conscious brand positioning.
+- Locations:
+  * Bridal Section: "...craft bespoke gold sets and custom rings using recycled gold."
+  * Metadata Description: "Shop sustainable designs."
+
+8. Lifetime Exchange
+-------------------
+- Usage: Consumer confidence keyword.
+- Locations:
+  * Aananda Promise Card: "Lifetime Exchange at today's MCX rate."
+
+==========================================================
+Generated on: May 8, 2026

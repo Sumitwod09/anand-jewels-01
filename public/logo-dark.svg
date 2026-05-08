@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img" aria-label="Aananda Jewellers — Where Every Piece Tells a Story">
+  <title>Aananda Jewellers</title>
+  <g transform="translate(200, 28)">
+    <polygon points="0,-22 18,-8 18,8 0,22 -18,8 -18,-8" fill="#F8D0CB" opacity="0.2"/>
+    <polygon points="0,-22 18,-8 0,0" fill="#FAF7F5" opacity="0.7"/>
+    <polygon points="0,-22 -18,-8 0,0" fill="#F8D0CB" opacity="0.9"/>
+    <polygon points="18,-8 18,8 0,0" fill="#e0c9c9" opacity="0.8"/>
+    <polygon points="-18,-8 -18,8 0,0" fill="#FAF7F5" opacity="0.6"/>
+    <polygon points="0,22 18,8 0,0" fill="#F8D0CB" opacity="0.7"/>
+    <polygon points="0,22 -18,8 0,0" fill="#e0c9c9" opacity="0.6"/>
+    <circle cx="0" cy="-4" r="3" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <text x="200" y="82" font-family="Georgia, serif" font-size="32" font-weight="700"
+        fill="#F8D0CB" text-anchor="middle" letter-spacing="1">Aananda Jewellers</text>
+  <line x1="80" y1="94" x2="320" y2="94" stroke="#F8D0CB" stroke-width="0.8" opacity="0.5"/>
+  <circle cx="200" cy="94" r="2.5" fill="#F8D0CB" opacity="0.7"/>
+  <text x="200" y="116" font-family="Georgia, serif" font-size="13" font-style="italic"
+        fill="#e0c9c9" text-anchor="middle" letter-spacing="0.5">Where Every Piece Tells a Story</text>
+</svg>

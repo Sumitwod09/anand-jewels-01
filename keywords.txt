@@ -1,0 +1,24 @@
+ANAND JEWELS - SEO KEYWORD STRATEGY
+
+CORE KEYWORDS:
+1. Anand Jewels - Primary Brand Identifier.
+2. Custom Gold Jewellery - Focal niche.
+3. Bespoke Bridal Sets - High-intent luxury segment.
+4. Mumbai Artisan - Local authority and craftsmanship signal.
+5. Minimalist Daily Wear - Secondary niche for volume.
+6. BIS Hallmarked Gold - Trust and quality assurance.
+7. 22K & 24K Gold Rates - Traffic driver for local shoppers.
+8. Sustainable Gold - Modern ethical appeal.
+
+IMPLEMENTATION:
+1. Meta Tags (layout.tsx): Injected as global metadata for indexing.
+2. Semantic HTML: Used in H1 and H2 tags across the Homepage (page.tsx).
+3. Dynamic Metadata (products/[slug]/page.tsx): Automatically generated based on product purity and category (e.g., "Bespoke Handmade 22K Gold Necklaces").
+4. Image Alt Text: Every product image includes brand and purity keywords for Image Search optimization.
+5. Manifest.json: Updated description with core mission keywords for "Add to Home Screen" discovery.
+6. Footer: Included localized "Mumbai" and "Artisan" keywords in the brand summary.
+
+CONTACT INFO:
+WhatsApp: +91 70213 84681
+Support: +91 70213 84681
+Location: Zaveri Bazaar, Mumbai

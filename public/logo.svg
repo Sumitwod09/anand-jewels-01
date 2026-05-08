@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 10 320 110" role="img" aria-label="Anand Jewels">
+  <title>Anand Jewels Logo</title>
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D39858;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#EACEAA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#85431E;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Winged/Butterfly Motif (Inspired by Reference) -->
+  <g transform="translate(200, 38) scale(0.9)">
+    <path d="M-40,0 C-60,-20 -60,-40 -40,-40 C-20,-40 -10,-20 0,0 C10,-20 20,-40 40,-40 C60,-40 60,-20 40,0 C60,20 60,40 40,40 C20,40 10,20 0,0 C-10,20 -20,40 -40,40 C-60,40 -60,20 -40,0 Z" 
+          fill="url(#goldGrad)" opacity="1"/>
+    <circle cx="0" cy="0" r="4" fill="#150C0C"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="200" y="85" font-family="'Belleza', 'Georgia', serif" font-size="34" font-weight="400" 
+        fill="#EACEAA" text-anchor="middle" letter-spacing="5">ANAND JEWELS</text>
+  <text x="200" y="105" font-family="'Belleza', 'Georgia', serif" font-size="10" font-style="italic" 
+        fill="#D39858" text-anchor="middle" letter-spacing="3">BESPOKE GOLD ARTISTRY</text>
+</svg>
